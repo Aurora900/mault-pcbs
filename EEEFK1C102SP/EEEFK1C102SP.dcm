@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP EEEFK1C102SP
+D Panasonic 1000uF 16 V dc Aluminium Electrolytic Capacitor, FKS Series 2000h 10 (Dia.) x 10.2mm
+K
+F http://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1251.pdf
+$ENDCMP
+#
+#End Doc Library

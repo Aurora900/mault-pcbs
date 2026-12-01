@@ -1,0 +1,35 @@
+# --- KiCad backups, history and autosaves ---
+*-backups/
+_restore_backup*/
+.history/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-bak
+_autosave-*
+\#auto_saved_files#
+~*.lck
+*.lck
+fp-info-cache
+
+# Per-user local settings (window layout, layer visibility, etc.)
+*.kicad_prl
+
+# --- Claude-related working files ---
+Claude outputs/
+claude_work/
+claude_*
+.claude/
+CLAUDE.md
+
+# --- Reference material kept out of the repo ---
+Datasheets/
+old BOM.xlsx
+
+# --- OS / editor clutter ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.dropbox
+.dropbox.attr

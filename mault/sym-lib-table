@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPS259470ARPWR") (type "KiCad") (uri "${KIPRJMOD}/../TPS259470ARPWR/TPS259470ARPWR.kicad_sym") (options "") (descr ""))
+	(lib (name "LP38692MP-5_0_NOPB") (type "KiCad") (uri "${KIPRJMOD}/../LP38692MP-5.0NOPB/LP38692MP-5_0_NOPB.kicad_sym") (options "") (descr ""))
+	(lib (name "PRT-10811") (type "KiCad") (uri "${KIPRJMOD}/../PRT-10811/PRT-10811.kicad_sym") (options "") (descr ""))
+	(lib (name "SN74AHCT1G125DBVR") (type "KiCad") (uri "${KIPRJMOD}/../SN74AHCT1G125DBVR/SN74AHCT1G125DBVR.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,11 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "EEEFK1C102SP") (type "KiCad") (uri "${KIPRJMOD}/../EEEFK1C102SP") (options "") (descr ""))
+	(lib (name "TPS259470ARPWR") (type "KiCad") (uri "${KIPRJMOD}/../TPS259470ARPWR") (options "") (descr ""))
+	(lib (name "LP38692MP-5.0NOPB") (type "KiCad") (uri "${KIPRJMOD}/../LP38692MP-5.0NOPB") (options "") (descr ""))
+	(lib (name "PRT-10811") (type "KiCad") (uri "${KIPRJMOD}/../PRT-10811") (options "") (descr ""))
+	(lib (name "EXB-38V331JV") (type "KiCad") (uri "${KIPRJMOD}/../EXB-38V331JV") (options "") (descr ""))
+	(lib (name "875105242010") (type "KiCad") (uri "${KIPRJMOD}/../875105242010") (options "") (descr ""))
+	(lib (name "SN74AHCT1G125DBVR") (type "KiCad") (uri "${KIPRJMOD}/../SN74AHCT1G125DBVR") (options "") (descr ""))
+	(lib (name "DC-005-A200") (type "KiCad") (uri "${KIPRJMOD}/../DC-005-A200") (options "") (descr ""))
+)

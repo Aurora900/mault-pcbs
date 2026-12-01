@@ -1,0 +1,26 @@
+EESchema-LIBRARY Version 2.3
+#encoding utf-8
+#SamacSys ECAD Model PRT-10811
+#/1308474/2203688/2.50/3/3/Connector
+DEF PRT-10811 J 0 30 Y Y 1 F N
+F0 "J" 650 300 50 H V L CNN
+F1 "PRT-10811" 650 200 50 H V L CNN
+F2 "PRT10811" 650 100 50 H I L CNN
+F3 "https://www.digikey.ph/en/products/detail/sparkfun-electronics/PRT-10811/14671651" 650 0 50 H I L CNN
+F4 "Power Barrel Connector Jack 2.10mm ID (0.083\"), 5.50mm OD (0.217\") Through Hole, Right Angle , 20VDC , 4A , -20C ~ 70C" 650 -100 50 H I L CNN "Description"
+F5 "11" 650 -200 50 H I L CNN "Height"
+F6 "SparkFun" 650 -300 50 H I L CNN "Manufacturer_Name"
+F7 "PRT-10811" 650 -400 50 H I L CNN "Manufacturer_Part_Number"
+F8 "474-PRT-10811" 650 -500 50 H I L CNN "Mouser Part Number"
+F9 "https://www.mouser.co.uk/ProductDetail/SparkFun/PRT-10811?qs=WyAARYrbSna7U1x2Qa%2FYmw%3D%3D" 650 -600 50 H I L CNN "Mouser Price/Stock"
+F10 "PRT-10811" 650 -700 50 H I L CNN "Arrow Part Number"
+F11 "https://www.arrow.com/en/products/prt-10811/sparkfun-electronics?utm_currency=USD&region=nac" 650 -800 50 H I L CNN "Arrow Price/Stock"
+DRAW
+X 1 1 800 -100 200 L 50 50 0 0 P
+X 2 2 800 0 200 L 50 50 0 0 P
+X 3 3 0 0 200 R 50 50 0 0 P
+P 5 0 1 6 200 100 600 100 600 -200 200 -200 200 100 N
+ENDDRAW
+ENDDEF
+#
+#End Library
