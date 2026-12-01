@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LP38692MP-5.0_NOPB
+D LP38692MP-5.0/NOPB, Low Dropout Voltage Regulator, 1A, 5 V +/-2.5%, 2.7  10 Vin, 5-Pin SOT-223
+K
+F http://www.ti.com/lit/ds/symlink/lp38692.pdf
+$ENDCMP
+#
+#End Doc Library
